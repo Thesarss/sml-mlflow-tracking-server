@@ -1,0 +1,15 @@
+{
+  "training_accuracy_score": 1.0,
+  "training_precision_score": 1.0,
+  "training_recall_score": 1.0,
+  "training_f1_score": 1.0,
+  "test_accuracy_score": 0.8032786885245902,
+  "test_precision_weighted": 0.8221511395441824,
+  "test_recall_weighted": 0.8032786885245902,
+  "test_f1_weighted": 0.7975188303057155,
+  "test_roc_auc": 0.8961038961038961,
+  "test_balanced_accuracy": 0.7911255411255411,
+  "test_mcc": 0.6180724188477789,
+  "test_log_loss": 0.412450667071689,
+  "cv_best_f1_weighted": 0.8413898659127762
+}
